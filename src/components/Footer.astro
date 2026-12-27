@@ -2,6 +2,8 @@
 // Footer component
 import { Image } from 'astro:assets';
 import logoSuarez from '../assets/img/logosuarez-removebg-preview.png';
+
+const currentYear = new Date().getFullYear();
 ---
 
 <footer class="footer">
@@ -86,7 +88,7 @@ import logoSuarez from '../assets/img/logosuarez-removebg-preview.png';
 		<!-- Footer Bottom -->
 		<div class="footer-bottom">
 			<div class="bottom-left">
-				<p>© 2025 Suarez y Tobar Limitada</p>
+				<p>© {currentYear} Suarez y Tobar Limitada</p>
 				<span class="rut">RUT: 76.229.740-K</span>
 			</div>
 			<div class="bottom-right">
